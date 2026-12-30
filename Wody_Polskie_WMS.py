@@ -250,11 +250,11 @@ class WodyPolskieWMS:
         ["9", "Nieaktualne JCWPd", "https://wody.isok.gov.pl/gpservices/KZGW/ISOK_IIaPGW2023/MapServer/WMSServer?"]]
 
 
-        worp1 = [["1", "Obszary narażone na niebezpieczeństwo powodzi-od morza", "https://wody.isok.gov.pl/gpservices/KZGW/ISOK_WORP_ONNP_1/MapServer/WMSServer?"]]
+        worp1 = [["0", "Obszary narażone na niebezpieczeństwo powodzi-od morza", "https://wody.isok.gov.pl/gpservices/KZGW/ISOK_WORP_ONNP_1/MapServer/WMSServer?"]]
 
-        worp2 = [["1", "Obszary narażone na niebezpieczeństwo powodzi-rzeczne", "https://wody.isok.gov.pl/gpservices/KZGW/ISOK_WORP_ONNP_2/MapServer/WMSServer?"]]
+        worp2 = [["0", "Obszary narażone na niebezpieczeństwo powodzi-rzeczne", "https://wody.isok.gov.pl/gpservices/KZGW/ISOK_WORP_ONNP_2/MapServer/WMSServer?"]]
 
-        worp3 = [["1", "Obszary narażone na niebezpieczeństwo powodzi-zniszczenie budowli piętrzących", "https://wody.isok.gov.pl/gpservices/KZGW/ISOK_WORP_ONNP_3/MapServer/WMSServer?"]]
+        worp3 = [["0", "Obszary narażone na niebezpieczeństwo powodzi-zniszczenie budowli piętrzących", "https://wody.isok.gov.pl/gpservices/KZGW/ISOK_WORP_ONNP_3/MapServer/WMSServer?"]]
 
         worp4 = [["1", "Powodzie prawdopodobne od morza o mechanizmie naturalnego wezbrania", "https://wody.isok.gov.pl/gpservices/KZGW/ISOK_WORP_v2/MapServer/WMSServer?"],
         ["2", "Powodzie prawdopodobne rzeczne w wyniku awarii budowli hydrotechnicznycht", "https://wody.isok.gov.pl/gpservices/KZGW/ISOK_WORP_v2/MapServer/WMSServer?"],
@@ -328,38 +328,38 @@ class WodyPolskieWMS:
         ["4", "wody powierzchniowe", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Glebokosc_WysokiePrawdopodPowodzi/MapServer/WMSServer"],
         ["1", "głębokość wody w [m]", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Glebokosc_WysokiePrawdopodPowodzi/MapServer/WMSServer"]]
 
-        mzp4 = [["2", "obszar zagrożenia powodziowego", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_NiskiePrawdopodPowodzi/MapServer/WMSServer?"],
-        ["3", "kierunki przepływu wody", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_NiskiePrawdopodPowodzi/MapServer/WMSServer?"],
-        ["6", "wał przeciwpowodziowy, zapora boczna", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_NiskiePrawdopodPowodzi/MapServer/WMSServer?"],
-        ["7", "kilometraż rzeki", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_NiskiePrawdopodPowodzi/MapServer/WMSServer?"],
-        ["8", "rzędna korony wału przeciwpowodziowego", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_NiskiePrawdopodPowodzi/MapServer/WMSServer?"],
-        ["9", "maksymalna rzędna zwierciadła wody", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_NiskiePrawdopodPowodzi/MapServer/WMSServer?"],
-        ["10", "skorowidz arkuszy", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_NiskiePrawdopodPowodzi/MapServer/WMSServer?"],
-        ["4", "cieki naturalne i kanały", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_NiskiePrawdopodPowodzi/MapServer/WMSServer?"],
-        ["5", "wody powierzchniowe", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_NiskiePrawdopodPowodzi/MapServer/WMSServer?"],
-        ["1", "prędkość przepływu wody [m/s]", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_NiskiePrawdopodPowodzi/MapServer/WMSServer?"]]
+        mzp4 = [["1", "obszar zagrożenia powodziowego", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_NiskiePrawdopodPowodzi/MapServer/WMSServer?"],
+        ["2", "kierunki przepływu wody", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_NiskiePrawdopodPowodzi/MapServer/WMSServer?"],
+        ["5", "wał przeciwpowodziowy, zapora boczna", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_NiskiePrawdopodPowodzi/MapServer/WMSServer?"],
+        ["6", "kilometraż rzeki", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_NiskiePrawdopodPowodzi/MapServer/WMSServer?"],
+        ["7", "rzędna korony wału przeciwpowodziowego", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_NiskiePrawdopodPowodzi/MapServer/WMSServer?"],
+        ["8", "maksymalna rzędna zwierciadła wody", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_NiskiePrawdopodPowodzi/MapServer/WMSServer?"],
+        ["9", "skorowidz arkuszy", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_NiskiePrawdopodPowodzi/MapServer/WMSServer?"],
+        ["3", "cieki naturalne i kanały", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_NiskiePrawdopodPowodzi/MapServer/WMSServer?"],
+        ["4", "wody powierzchniowe", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_NiskiePrawdopodPowodzi/MapServer/WMSServer?"],
+        ["0", "prędkość przepływu wody [m/s]", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_NiskiePrawdopodPowodzi/MapServer/WMSServer?"]]
 
-        mzp5 = [["2", "obszar szczególnego zagrożenia powodzią", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_SredniePrawdopodPowodzi/MapServer/WMSServer?"],
-        ["3", "kierunki przepływu wody", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_SredniePrawdopodPowodzi/MapServer/WMSServer?"],
-        ["6", "wał przeciwpowodziowy, zapora boczna", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_SredniePrawdopodPowodzi/MapServer/WMSServer?"],
-        ["7", "kilometraż rzeki", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_SredniePrawdopodPowodzi/MapServer/WMSServer?"],
-        ["8", "rzędna korony wału przeciwpowodziowego", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_SredniePrawdopodPowodzi/MapServer/WMSServer?"],
-        ["9", "maksymalna rzędna zwierciadła wody", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_SredniePrawdopodPowodzi/MapServer/WMSServer?"],
-        ["10", "skorowidz arkuszy", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_SredniePrawdopodPowodzi/MapServer/WMSServer?"],
-        ["4", "cieki naturalne i kanały", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_SredniePrawdopodPowodzi/MapServer/WMSServer?"],
-        ["5", "wody powierzchniowe", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_SredniePrawdopodPowodzi/MapServer/WMSServer?"],
-        ["1", "prędkość przepływu wody [m/s]", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_SredniePrawdopodPowodzi/MapServer/WMSServer?"]]
+        mzp5 = [["1", "obszar szczególnego zagrożenia powodzią", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_SredniePrawdopodPowodzi/MapServer/WMSServer?"],
+        ["2", "kierunki przepływu wody", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_SredniePrawdopodPowodzi/MapServer/WMSServer?"],
+        ["5", "wał przeciwpowodziowy, zapora boczna", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_SredniePrawdopodPowodzi/MapServer/WMSServer?"],
+        ["6", "kilometraż rzeki", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_SredniePrawdopodPowodzi/MapServer/WMSServer?"],
+        ["7", "rzędna korony wału przeciwpowodziowego", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_SredniePrawdopodPowodzi/MapServer/WMSServer?"],
+        ["8", "maksymalna rzędna zwierciadła wody", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_SredniePrawdopodPowodzi/MapServer/WMSServer?"],
+        ["9", "skorowidz arkuszy", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_SredniePrawdopodPowodzi/MapServer/WMSServer?"],
+        ["3", "cieki naturalne i kanały", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_SredniePrawdopodPowodzi/MapServer/WMSServer?"],
+        ["4", "wody powierzchniowe", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_SredniePrawdopodPowodzi/MapServer/WMSServer?"],
+        ["0", "prędkość przepływu wody [m/s]", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_SredniePrawdopodPowodzi/MapServer/WMSServer?"]]
 
-        mzp6 = [["2", "obszar szczególnego zagrożenia powodzią", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_WysokiePrawdopodPowodzi/MapServer/WMSServer?"],
-        ["3", "kierunki przepływu wody", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_WysokiePrawdopodPowodzi/MapServer/WMSServer?"],
-        ["6", "wał przeciwpowodziowy, zapora boczna", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_WysokiePrawdopodPowodzi/MapServer/WMSServer?"],
-        ["7", "kilometraż rzeki", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_WysokiePrawdopodPowodzi/MapServer/WMSServer?"],
-        ["8", "rzędna korony wału przeciwpowodziowego", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_WysokiePrawdopodPowodzi/MapServer/WMSServer?"],
-        ["9", "maksymalna rzędna zwierciadła wody", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_WysokiePrawdopodPowodzi/MapServer/WMSServer?"],
-        ["10", "skorowidz arkuszy", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_WysokiePrawdopodPowodzi/MapServer/WMSServer?"],
-        ["4", "cieki naturalne i kanały", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_WysokiePrawdopodPowodzi/MapServer/WMSServer?"],
-        ["5", "wody powierzchniowe", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_WysokiePrawdopodPowodzi/MapServer/WMSServer?"],
-        ["1", "prędkość przepływu wody [m/s]", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_WysokiePrawdopodPowodzi/MapServer/WMSServer?"]]
+        mzp6 = [["1", "obszar szczególnego zagrożenia powodzią", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_WysokiePrawdopodPowodzi/MapServer/WMSServer?"],
+        ["2", "kierunki przepływu wody", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_WysokiePrawdopodPowodzi/MapServer/WMSServer?"],
+        ["5", "wał przeciwpowodziowy, zapora boczna", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_WysokiePrawdopodPowodzi/MapServer/WMSServer?"],
+        ["6", "kilometraż rzeki", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_WysokiePrawdopodPowodzi/MapServer/WMSServer?"],
+        ["7", "rzędna korony wału przeciwpowodziowego", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_WysokiePrawdopodPowodzi/MapServer/WMSServer?"],
+        ["8", "maksymalna rzędna zwierciadła wody", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_WysokiePrawdopodPowodzi/MapServer/WMSServer?"],
+        ["9", "skorowidz arkuszy", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_WysokiePrawdopodPowodzi/MapServer/WMSServer?"],
+        ["3", "cieki naturalne i kanały", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_WysokiePrawdopodPowodzi/MapServer/WMSServer?"],
+        ["4", "wody powierzchniowe", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_WysokiePrawdopodPowodzi/MapServer/WMSServer?"],
+        ["0", "prędkość przepływu wody [m/s]", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Predkosc_WysokiePrawdopodPowodzi/MapServer/WMSServer?"]]
 
         mzp7 = [["1", "obszar zagrożenia powodziowego", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Glebokosc_ZniszczenieWaluPowodziowego/MapServer/WMSServer?"],
         ["4", "miejsce zniszczenia wału przeciwpow.", "https://wody.isok.gov.pl/gpservices/KZGW/MZP20_Glebokosc_ZniszczenieWaluPowodziowego/MapServer/WMSServer?"],
@@ -628,8 +628,8 @@ class WodyPolskieWMS:
         mrp5 = [["1", "cieki naturalne i kanały", "https://wody.isok.gov.pl/gpservices/KZGW/MRP20_SkutkiZycieZdrowiePotencjalneStraty_ZniszczenieWaluSztormowego/MapServer/WMSServer?"],
         ["3", "obszar zagrożenia powodziowego", "https://wody.isok.gov.pl/gpservices/KZGW/MRP20_SkutkiZycieZdrowiePotencjalneStraty_ZniszczenieWaluSztormowego/MapServer/WMSServer?"],
         ["6", "wał przeciwpowodziowy, przeciwsztormowy", "https://wody.isok.gov.pl/gpservices/KZGW/MRP20_SkutkiZycieZdrowiePotencjalneStraty_ZniszczenieWaluSztormowego/MapServer/WMSServer?"],
-        ["3", "miejscowości zagrożone powodzią", "https://wody.isok.gov.pl/gpservices/KZGW/MRP20_SkutkiZycieZdrowiePotencjalneStraty_ZniszczenieWaluSztormowego/MapServer/WMSServer?"],
-        ["4", "budynki", "https://wody.isok.gov.pl/gpservices/KZGW/MRP20_SkutkiZycieZdrowiePotencjalneStraty_ZniszczenieWaluSztormowego/MapServer/WMSServer?"],
+        ["4", "miejscowości zagrożone powodzią", "https://wody.isok.gov.pl/gpservices/KZGW/MRP20_SkutkiZycieZdrowiePotencjalneStraty_ZniszczenieWaluSztormowego/MapServer/WMSServer?"],
+        ["5", "budynki", "https://wody.isok.gov.pl/gpservices/KZGW/MRP20_SkutkiZycieZdrowiePotencjalneStraty_ZniszczenieWaluSztormowego/MapServer/WMSServer?"],
         ["7", "granica portu i przystani morskiej", "https://wody.isok.gov.pl/gpservices/KZGW/MRP20_SkutkiZycieZdrowiePotencjalneStraty_ZniszczenieWaluSztormowego/MapServer/WMSServer?"],
         ["8", "granica pasa technicznego brzegu morskiego", "https://wody.isok.gov.pl/gpservices/KZGW/MRP20_SkutkiZycieZdrowiePotencjalneStraty_ZniszczenieWaluSztormowego/MapServer/WMSServer?"],
         ["9", "granica pasa ochronnego brzegu morskiego", "https://wody.isok.gov.pl/gpservices/KZGW/MRP20_SkutkiZycieZdrowiePotencjalneStraty_ZniszczenieWaluSztormowego/MapServer/WMSServer?"],
